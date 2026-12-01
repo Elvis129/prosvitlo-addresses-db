@@ -1,9 +1,9 @@
 {
-  "version": "3.30.3",
-  "last_updated": "2026-11-30T00:00:00Z",
+  "version": "3.31.0",
+  "last_updated": "2026-12-01T00:00:00Z",
   "total_addresses": 357796,
   "total_cities": 1249,
-  "description": "V3.30.3: Хмельницький, вул. Гоголя 93 3.2->2.2 (скарга користувача 30.11; пошук hoe двічі дав 2.2 — 30.11 15:10 і 20:46; ранкова queue_watch 30.11 ще 3.2; xlsx hoe від 23.11 — 5.2). No empty lists added.",
+  "description": "V3.31.0: ДТЕК Дніпро — база з обходу Yasno 26.11-01.12.2026: 544998 будинків (1002 НП, 19413 вулиць), у групах 1…18 — 495868; нових будинків ~96 тис. Групи стартові: ДТЕК переносить будинки щодня, збережені адреси сервер перепитує кожні 2 год. No empty lists added.",
   "files": {
     "addresses.json": "v1 - original (343863 addresses)",
     "addresses_v2.json": "v2 - fixed letters, 357796 addresses",
@@ -21,7 +21,7 @@
     "addresses_lv_v1.json": "Lviv - keyed by lv::{settlement KATOTTG} (or lv::{hromada}::{settlement} without one) (502816 addresses, 13792 exempt from GPV); katottg for 1844 of 1866 settlements (codifier 2026-07-07)",
     "addresses_kv_v1.json": "Kyiv city - one settlement kv::Київ::київ (50972 addresses, 60 groups N.1); katottg UA80000000000093317; groups as of 24.11.2026 (Yasno), saved houses re-asked 26.11.2026; houses Yasno puts in N.2 keep their previous group; 2 saved houses re-asked twice 27.11.2026, 1 more 28.11.2026",
     "addresses_cn_v1.json": "Chernihiv - keyed by cn::{settlement KATOTTG} (or cn::{дільниця}::{name}) (298173 addresses); katottg for 1113 of 1239 settlements (codifier 2026-07-07)",
-    "addresses_dp_v1.json": "Dnipropetrovsk, ДТЕК ДнЕМ only - keyed by dp::{Yasno city id}, settlement_id = 1200000 + Yasno id (yasno_city_id kept) (448856 addresses, 12541 in several subqueues, 2 without one); hromada + katottg for 739 of 963 settlements (codifier 2026-07-07); 27.11.2026: 77 houses of saved addresses moved to DTEK's new groups 1-18 (bare labels, Yasno re-asked 27.11), the rest keep 1.1-6.2 until a stable snapshot exists",
+    "addresses_dp_v1.json": "Dnipropetrovsk, ДТЕК ДнЕМ only - keyed by dp::{Yasno city id}, settlement_id = 1200000 + Yasno id (yasno_city_id kept) (544998 addresses, 43873 in several groups/subqueues, 0 without one); hromada + katottg for 739 of 1002 settlements (codifier 2026-07-07); 27.11.2026: 77 houses of saved addresses moved to DTEK's new groups 1-18 (bare labels, Yasno re-asked 27.11), the rest keep 1.1-6.2 until a stable snapshot exists; 18 groups since 26.11.2026 (bare «1»…«18»): 495868 houses grouped by the Yasno crawl 26.11-01.12.2026, the rest keep the old subqueue; places new to Yasno keyed dp::n{k}, settlement_id from 1201500",
     "addresses_rv_v1.json": "Rivne - keyed by rv::{hromada}::{settlement} (687 settlements): numbered houses, streets listed without numbers (`street_queues`) and villages listed whole (`settlement_queues`, 497)"
   },
   "regions": {
@@ -173,13 +173,13 @@
     "dnipropetrovska-dnem": {
       "file": "addresses_dp_v1.json",
       "operator": "АТ «ДТЕК Дніпровські електромережі»",
-      "settlements": 963,
-      "streets": 16536,
-      "addresses": 448856,
+      "settlements": 1002,
+      "streets": 19413,
+      "addresses": 544998,
       "katottg": true,
-      "katottg_coverage": "739/963",
-      "note": "мережа ДТЕК ДнЕМ (решта області — ЦЕК, addresses_cek_v1.json; 13 із 14 НП ЦЕК є в обох базах, кожен будинок належить одному оператору); Yasno regionId=3, dsoId=301; міста — черга кожного будинку, села — 3 проби на вулицю, при розбіжності — кожен будинок; вводи «N ввод K» зведено в будинок N з чергами всіх вводів; записи одного НП під кількома id Yasno злито за КАТОТТГ (Новомосковськ → Самар); з 27.11.2026 ДТЕК — 18 груп (голі номери «1»…«18»), групу мають лише перепитані будинки збережених адрес, решта — стара підчерга (сервер: «немає даних»)",
-      "queues_updated": "2026-11-27 (лише будинки збережених адрес, 18 груп)"
+      "katottg_coverage": "739/1002",
+      "note": "мережа ДТЕК ДнЕМ (решта області — ЦЕК, addresses_cek_v1.json; 13 із 14 НП ЦЕК є в обох базах, кожен будинок належить одному оператору); Yasno regionId=3, dsoId=301; міста — черга кожного будинку, села — 3 проби на вулицю, при розбіжності — кожен будинок; вводи «N ввод K» зведено в будинок N з чергами всіх вводів; записи одного НП під кількома id Yasno злито за КАТОТТГ (Новомосковськ → Самар); з 26.11.2026 ДТЕК — 18 груп (голі номери «1»…«18»): 495868 з 544998 будинків у групах за обходом Yasno 26.11-01.12.2026 (міста — кожен будинок, села — 3 проби на вулицю), решта — стара підчерга (сервер: «група ще невідома»); ДТЕК переносить будинки між групами щодня — групи збережених адрес сервер перепитує в Yasno кожні 2 год; «8/А» і «8А» на одній вулиці — різні будинки",
+      "queues_updated": "2026-12-01 (обхід Yasno 26.11-01.12.2026, 18 груп)"
     },
     "rivnenska": {
       "file": "addresses_rv_v1.json",
