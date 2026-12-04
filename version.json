@@ -1,9 +1,9 @@
 {
-  "version": "3.31.4",
-  "last_updated": "2026-12-03T00:00:00Z",
+  "version": "3.31.5",
+  "last_updated": "2026-12-04T00:00:00Z",
   "total_addresses": 357796,
   "total_cities": 1249,
-  "description": "V3.31.4: повторна звірка черг 03.12. Khmelnytskyi: 3 house(s) of saved addresses, the same answer on two operator reads (queue_watch morning and evening 03.12): Маків, вул. Гулеватого 65 5.2->3.1; Полонне, вул. Замкова 35 3.2->4.1; Хмельницький, вул. Підгірна 10 5.2->5.1. No empty lists added.",
+  "description": "V3.31.5: повторна звірка черг 04.12. Khmelnytskyi: 2 house(s) of saved addresses, the same answer on two operator reads (queue_watch morning and evening 04.12): Печеськи, вул. Вишнева 8 2.2->1.1; Хмельницький, пров. Лапушкіна Йосипа 9 3.1->2.2. Ternopil: 1 house(s) of saved addresses, the same answer on two operator reads (queue_watch morning and evening 04.12): Борщів, вул. Січових Стрільців 4 1.1+2.1->1.1. No empty lists added.",
   "files": {
     "addresses.json": "v1 - original (343863 addresses)",
     "addresses_v2.json": "v2 - fixed letters, 357796 addresses",
@@ -32,7 +32,7 @@
       "streets": 18104,
       "addresses": 372308,
       "katottg": true,
-      "queues_updated": "2026-12-03 (partial)"
+      "queues_updated": "2026-12-04 (partial)"
     },
     "ternopilska": {
       "file": "addresses_te_v1.json",
@@ -42,7 +42,7 @@
       "addresses": 273728,
       "katottg": true,
       "katottg_coverage": "1042/1046",
-      "queues_updated": "2026-12-02 (partial)"
+      "queues_updated": "2026-12-04 (partial)"
     },
     "zhytomyrska": {
       "file": "addresses_zt_v1.json",
