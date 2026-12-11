@@ -1,9 +1,9 @@
 {
-  "version": "3.31.9",
-  "last_updated": "2026-12-10T00:00:00Z",
+  "version": "3.31.10",
+  "last_updated": "2026-12-11T00:00:00Z",
   "total_addresses": 357796,
   "total_cities": 1249,
-  "description": "V3.31.9: повторна звірка черг 10.12. Khmelnytskyi: 1 house(s) of saved addresses, the same answer on two operator reads (queue_watch morning and evening 10.12): Хмельницький, пров. Затишний 18 3.2->6.1. Kyiv: 1 house(s) of saved addresses, the same answer on two operator reads (queue_watch morning and evening 10.12): Київ, вул. Набережно-Корчуватська 96 46.1->26.1. No empty lists added.",
+  "description": "V3.31.10: повторна звірка черг 11.12. Khmelnytskyi: 1 house(s) of saved addresses, the same answer on two operator reads (queue_watch morning and evening 11.12): Хмельницький, вул. Шевченка 69 3.2+4.1+5.1+6.2->4.1+5.1+6.2. No empty lists added.",
   "files": {
     "addresses.json": "v1 - original (343863 addresses)",
     "addresses_v2.json": "v2 - fixed letters, 357796 addresses",
@@ -32,7 +32,7 @@
       "streets": 18104,
       "addresses": 372308,
       "katottg": true,
-      "queues_updated": "2026-12-10 (partial)"
+      "queues_updated": "2026-12-11 (partial)"
     },
     "ternopilska": {
       "file": "addresses_te_v1.json",
