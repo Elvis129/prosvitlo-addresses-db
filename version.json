@@ -1,9 +1,9 @@
 {
-  "version": "3.31.16",
+  "version": "3.31.17",
   "last_updated": "2026-12-17T00:00:00Z",
   "total_addresses": 357796,
   "total_cities": 1249,
-  "description": "V3.31.16: Рівненщина - ще 229 сіл із тих самих списків черг оператора (область 09.12.2026), яких розбір раніше не брав: переліки «с.А, с.Б, с.В - повністю», сусідні села в одному рядку, описки в назвах (Ясенничі - Ясининичі, Тиховір - Тиховиж). No queue of 3.31.15 changed.",
+  "description": "V3.31.17: повторна звірка черг 17.12. Khmelnytskyi: 3 house(s) of saved addresses, the same answer on two operator reads (queue_watch morning and evening 17.12): Хмельницький, вул. Трембовецької 14 3.2->4.2; Хмельницький, пров. Дубівський 15 3.2->6.1; Сошне, вул. Центральна 172 3.1->4.2. Kyiv: 7 house(s) of saved addresses, the same answer on two operator reads (queue_watch morning and evening 17.12): Київ, вул. Зодчих 32 1.1->1.1+6.1; Київ, вул. Вербицького Архітектора 24 1.1->1.1+43.1; Київ, вул. Ірпінська 63/5 5.1->12.1; Київ, вул. Мудрака Олега 37 5.1->12.1+5.1; Київ, вул. Звіринецька 48 1.1->1.1+39.1; Київ, вул. Срібнокільська 4 1.1->48.1; Київ, просп. Оболонський 37В 4.1->7.1. No empty lists added.",
   "files": {
     "addresses.json": "v1 - original (343863 addresses)",
     "addresses_v2.json": "v2 - fixed letters, 357796 addresses",
@@ -32,7 +32,7 @@
       "streets": 18104,
       "addresses": 372308,
       "katottg": true,
-      "queues_updated": "2026-12-16 (partial)"
+      "queues_updated": "2026-12-17 (partial)"
     },
     "ternopilska": {
       "file": "addresses_te_v1.json",
@@ -158,7 +158,7 @@
       "addresses": 49550,
       "katottg": true,
       "note": "Yasno public API addresses/v2 (regionId=25, dsoId=902): вулиці → будинки → група, кожен будинок опитано (109 363 запити); 60 груп у вигляді «N.1»; 236 будинків у кількох групах; планових/аварійних ДТЕК не публікує відкрито — застосунок показує примітку «лише графік»",
-      "queues_updated": "2026-12-15 (partial)"
+      "queues_updated": "2026-12-17 (partial)"
     },
     "chernihivska": {
       "file": "addresses_cn_v1.json",
