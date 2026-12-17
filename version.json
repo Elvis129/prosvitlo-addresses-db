@@ -1,9 +1,9 @@
 {
-  "version": "3.31.15",
+  "version": "3.31.16",
   "last_updated": "2026-12-17T00:00:00Z",
   "total_addresses": 357796,
   "total_cities": 1249,
-  "description": "V3.31.15: Рівненщина за списками черг оператора від 09.12 (область) і 17.12.2026 (місто Рівне), попередні - 19.10. Rivne: 426 houses, 71 whole streets and 1 village moved to another queue, 674 houses and 78 whole streets added; street names kept as before where the operator only re-spelled them. meta.source_files names the PDFs the base was built from.",
+  "description": "V3.31.16: Рівненщина - ще 229 сіл із тих самих списків черг оператора (область 09.12.2026), яких розбір раніше не брав: переліки «с.А, с.Б, с.В - повністю», сусідні села в одному рядку, описки в назвах (Ясенничі - Ясининичі, Тиховір - Тиховиж). No queue of 3.31.15 changed.",
   "files": {
     "addresses.json": "v1 - original (343863 addresses)",
     "addresses_v2.json": "v2 - fixed letters, 357796 addresses",
@@ -184,14 +184,14 @@
     "rivnenska": {
       "file": "addresses_rv_v1.json",
       "operator": "ПрАТ «Рівнеобленерго»",
-      "settlements": 687,
-      "streets": 3950,
+      "settlements": 916,
+      "streets": 3971,
       "addresses": 16391,
-      "street_queues": 3327,
-      "settlement_queues": 497,
+      "street_queues": 3348,
+      "settlement_queues": 724,
       "katottg": true,
-      "katottg_coverage": "686/687",
-      "note": "PDF реєстру ГПВ (місто Рівне й область); номери будинків лише в 64 НП; street_queues — вулиця без номерів цілком в одній черзі; settlement_queues — село «повністю», одна черга на все село (487 із 497 без вулиць — сервер показує їх лише збіркам з whole_village=true); не взято 170 із 667 сіл «повністю»: НП не визначено в кодифікаторі (147), кілька черг (11), вулиці в іншій черзі (12); списки від 09.12 і 17.12.2026"
+      "katottg_coverage": "915/916",
+      "note": "PDF реєстру ГПВ (місто Рівне й область), списки від 09.12 і 17.12.2026; номери будинків лише в 64 НП; street_queues — вулиця без номерів цілком в одній черзі; settlement_queues — все село в одній черзі (714 із 724 без вулиць — сервер показує їх лише збіркам з whole_village=true); не взято села, які оператор відносить до кількох черг або не називає"
     }
   },
   "_note_legacy_counters": "total_addresses / total_cities describe addresses_v2.json only; use 'regions' for per-file truth"
